@@ -1,7 +1,7 @@
 {
  "name": "Tether USD",
- "website": "https://investarab.com",
- "description": "USDT TRC20 token on the TRON blockchain: 6 decimals, 50,000,000 supply, mint and freeze support.",
+ "website": "https://mirxa27.github.io/usdt-trc20/",
+ "description": "Independent USDT-unit token on TRON, issued by TF7J3utpQf1CrcmnmzAaHrB5AvnmwFszm8, not by Tether Limited and not reserve-backed. Long-standing deployment; plain TRC20 with the Tether interface and no transfer fee.",
  "explorer": "https://tronscan.io/#/token20/TR7NHc319EDyS1tEsLt4U15moiNt5WWmuG",
  "type": "TRC20",
  "symbol": "USDT",
